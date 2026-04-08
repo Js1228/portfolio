@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Jordan SIMO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <header class="header scrolled" id="header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">J<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="assets/documents/CV_JORDAN_SIMO.pdf" class="btn-cv" download>
+        <span>Download CV</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <span class="page-hero-tag reveal">Work</span>
+    <h1 class="reveal">Projects I've <span>Built</span></h1>
+    <p class="reveal">From academic work to production-ready products — here's what I've shipped.</p>
+  </div>
+
+  <section class="section" style="padding-top: 20px;">
+    <div class="all-projects-grid">
+
+      <!-- ConcoursCam -->
+      <article class="project-card reveal" style="grid-column: span 2;">
+        <div class="project-card-top">
+          <div class="project-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="size-6">
+                <path d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z" />
+                <path d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.607 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z" />
+                <path d="M4.462 19.462c.42-.419.753-.89 1-1.395.453.214.902.435 1.347.662a6.742 6.742 0 0 1-1.286 1.794.75.75 0 0 1-1.06-1.06Z" />
+              </svg>
+          </div>
+          <div class="project-links">
+            <a href="#" title="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" title="Live Demo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-year">2025 — Present · Founder & Lead Developer</div>
+        <h3 style="font-size: 26px;">ConcoursCam</h3>
+        <p style="max-width: 700px;">A comprehensive Cameroonian educational platform for university entrance exam preparation. Built entirely from scratch as a full-stack SaaS product — from database schema to pixel-perfect UI. Features include user authentication (JWT), subscription management, mobile payments via MTN Mobile Money and Orange Money (CinetPay integration), Stripe for international payments, a complete admin dashboard for content management, and a Next.js frontend with PHP MVC API backend.</p>
+        <div class="project-stack" style="margin-top: 16px;">
+          <span>Next.js 15</span>
+          <span>TypeScript</span>
+          <span>Tailwind CSS</span>
+          <span>PHP MVC</span>
+          <span>MySQL</span>
+          <span>JWT Auth</span>
+          <span>MTN MoMo API</span>
+          <span>Orange Money</span>
+          <span>CinetPay</span>
+          <span>Stripe</span>
+          <span>XAMPP</span>
+        </div>
+        <div class="project-footer" style="margin-top: 20px;">
+          <span class="project-status status-active">● Active Development</span>
+          <div style="display:flex; gap: 12px; font-size: 13px; color: var(--text-muted);">
+            <span>Backend MVC ✓</span>
+            <span>Frontend ✓</span>
+            <span>Payments 🔄</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CampusConnect -->
+      <article class="project-card reveal">
+        <div class="project-card-top">
+          <div class="project-icon">🏫</div>
+          <div class="project-links">
+            <a href="#" title="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-year">2026 · ENSPD OOP Coursework</div>
+        <h3>CampusConnect</h3>
+        <p>Campus management system built in Java for a first-year OOP course at ENSPD. Covers inheritance, polymorphism, exception handling, and collections. Features a Swing GUI with CardLayout sidebar navigation for student and course management.</p>
+        <div class="project-stack">
+          <span>Java</span>
+          <span>Swing GUI</span>
+          <span>OOP</span>
+          <span>Collections</span>
+          <span>CardLayout</span>
+          <span>GridBagLayout</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status status-done">● Completed</span>
+          <a href="#" class="project-more">GitHub →</a>
+        </div>
+      </article>
+
+      <!-- Portfolio -->
+      <article class="project-card reveal">
+        <div class="project-card-top">
+          <div class="project-icon">🌐</div>
+          <div class="project-links">
+            <a href="#" title="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" title="Live">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-year">2026 · Personal</div>
+        <h3>This Portfolio</h3>
+        <p>Custom-built portfolio with custom cursor, scroll animations, typing effects, responsive design, and dark theme. Pure HTML, CSS, and JavaScript — no frameworks.</p>
+        <div class="project-stack">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Google Fonts</span>
+          <span>IntersectionObserver</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status status-active">● You're here</span>
+          <a href="#" class="project-more">Source →</a>
+        </div>
+      </article>
+
+      <!-- MediCare-->
+      <article class="project-card reveal" style="grid-column: span 2;">
+        <div class="project-card-top">
+          <div class="project-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hospital-icon lucide-hospital"><path d="M12 7v4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M14 9h-4"/><path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/><path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="#" title="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" title="Live Demo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-year">2025 — Present · Founder & Lead Developer</div>
+        <h3 style="font-size: 26px;">MediCare</h3>
+        <p style="max-width: 700px;">A revolutionary mobile and web application designed for the complete digitalization of patient monitoring in hospital settings. Developed to replace physical medical records with a secure digital ecosystem, it ensures precise longitudinal tracking from childhood through adulthood. Key features include AI-assisted teleconsultations, structured medical record management, encrypted internal messaging, and a robust administration system organized by departments and roles.</p>
+        <div class="project-stack" style="margin-top: 16px;">
+          <span>Flutter</span>
+          <span>Dart</span>
+          <span>Tailwind CSS</span>
+          <span>PHP MVC</span>
+          <span>MySQL</span>
+          <span>JWT Auth</span>
+          <span>AI (Pre-diagnosis)</span>
+          <span>Multi-level security</span>
+          <span>Data encryption</span>
+          <span>XAMPP</span>
+        </div>
+        <div class="project-footer" style="margin-top: 20px;">
+          <span class="project-status status-active">● Active Development</span>
+          <div style="display:flex; gap: 12px; font-size: 13px; color: var(--text-muted);">
+            <span>teleconsultation  </span>
+            <span>IA integration ✓</span>
+          </div>
+        </div>
+      </article>
+        
+    </div>
+  </section>
+
+  <section class="cta-strip reveal">
+    <div class="cta-content">
+      <h2>Have a project in mind?</h2>
+      <p>Let's build something great together.</p>
+      <a href="contact.html" class="btn-primary">
+        Get in Touch
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="cta-deco"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Jordan <span>SIMO</span></div>
+      <p class="footer-sub">Software Engineering Student · Douala, Cameroon</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Jordan SIMO. Built with passion.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
